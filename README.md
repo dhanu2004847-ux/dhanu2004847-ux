@@ -37,7 +37,7 @@
 
 I'm a **Software Engineering undergraduate at NSBM Green University**, passionate about transforming ideas into scalable, practical software.
 
-My main interests are **full-stack development, backend engineering, distributed systems, AI/ML, databases, and software architecture**.
+My main interests are **full-stack development, backend engineering, distributed systems, databases, and software architecture**.
 
 I enjoy working on projects where I can go beyond simply writing code — understanding the problem, designing the architecture, building the system, testing it, and shipping it.
 
@@ -78,7 +78,7 @@ I enjoy working on projects where I can go beyond simply writing code — unders
 ### 🛠️ Tools & Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,linux,andriodstudio,visualstudio" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,andriodstudio,visualstudio" />
 </p>
 
 ---
