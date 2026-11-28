@@ -1,4 +1,4 @@
-# ⚡ Hey, I'm Dhanushan
+# R. Dhanushan | Software Engineering
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:203a43,100:00f7ff&amp;height=180&amp;section=header&amp;text=DHANUSHAN&amp;fontSize=55&amp;fontColor=ffffff&amp;fontAlignY=35" alt="Dhanushan banner" />
@@ -10,36 +10,15 @@
   <a href="https://github.com/dhanu2004847-ux"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/dhanushan-ravindran-68011435a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://heartfelt-beijinho-6dac11.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-203a43?style=for-the-badge" alt="Portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=dhanu2004847-ux&amp;style=for-the-badge&amp;color=00b8c4&amp;label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
-## 🧬 About Me
+## Engineering profile
 
-I'm a Software Engineering undergraduate at **NSBM Green University (2025–2028)** with hands-on experience in full-stack development, REST APIs, relational databases and secure authentication.
+Software Engineering undergraduate at **NSBM Green University (2025–2028)**, building full-stack applications with Java, Spring Boot, C#, ASP.NET Core and React.
 
-My interests include backend engineering, software architecture, AI-assisted applications and secure software development. I'm seeking a software engineering internship to contribute to real-world projects and deepen my engineering skills.
+I focus on backend services, secure REST APIs, relational data models and practical AI integrations. I am seeking a software engineering internship where I can contribute to a team and develop production engineering experience.
 
-## 🧠 Tech Stack
-
-### Languages
-![Languages](https://skillicons.dev/icons?i=java,cs,python,js,ts,html,css)
-
-Java · C# · Python · JavaScript · TypeScript · SQL · HTML · CSS
-
-### Frameworks
-![Frameworks](https://skillicons.dev/icons?i=spring,dotnet,react,nextjs)
-
-Spring Boot · Spring Security · Spring Data JPA · ASP.NET Core (.NET 8) · Entity Framework Core · React · Next.js
-
-### Databases
-![Databases](https://skillicons.dev/icons?i=postgres,mysql)
-
-PostgreSQL · MySQL · SQL Server
-
-### Tools and APIs
-![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea,visualstudio)
-
-Git · GitHub · Docker · Postman · REST APIs · Swagger/OpenAPI · JWT · JetBrains Rider
+**Explore:** [Featured projects](#-featured-projects) · [Technical skills](#-tech-stack) · [Portfolio](https://heartfelt-beijinho-6dac11.netlify.app/)
 
 ## 🚀 Featured Projects
 
@@ -83,12 +62,41 @@ Git · GitHub · Docker · Postman · REST APIs · Swagger/OpenAPI · JWT · Jet
 
 [GitHub repository](https://github.com/Kaarthiraghav/PhotoConnect)
 
-## 🧩 Currently Learning
+## Engineering workflow
 
-- Dart, MongoDB and mobile application development
-- AI/ML, cloud architecture and containerization
-- Microservices, distributed systems and advanced backend engineering
-- Software testing and secure application development
+```mermaid
+flowchart LR
+    A[Requirements] --> B[System design]
+    B --> C[Implementation]
+    C --> D[Testing]
+    D --> E[Review and iteration]
+```
+
+## 🧠 Tech Stack
+
+### Languages
+![Languages](https://skillicons.dev/icons?i=java,cs,python,js,ts,html,css)
+
+Java · C# · Python · JavaScript · TypeScript · SQL · HTML · CSS
+
+### Frameworks
+![Frameworks](https://skillicons.dev/icons?i=spring,dotnet,react,nextjs)
+
+Spring Boot · Spring Security · Spring Data JPA · ASP.NET Core (.NET 8) · Entity Framework Core · React · Next.js
+
+### Databases
+![Databases](https://skillicons.dev/icons?i=postgres,mysql)
+
+PostgreSQL · MySQL · SQL Server
+
+### Tools and APIs
+![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea,visualstudio)
+
+Git · GitHub · Docker · Postman · REST APIs · Swagger/OpenAPI · JWT · JetBrains Rider
+
+## Learning and development
+
+Exploring cloud architecture, distributed systems, AI/ML, software testing, Dart and MongoDB.
 
 ## 📊 GitHub Activity
 
@@ -102,17 +110,21 @@ Git · GitHub · Docker · Postman · REST APIs · Swagger/OpenAPI · JWT · Jet
 
 [View my GitHub activity](https://github.com/dhanu2004847-ux)
 
-## 🎯 Development Philosophy & Goals
+## Contribution activity
 
-```text
-Understand → Design → Build → Test → Improve → Ship
-```
+<!-- Uncomment the picture block after the contribution-snake workflow succeeds for the first time.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhanu2004847-ux/dhanu2004847-ux/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhanu2004847-ux/dhanu2004847-ux/output/github-contribution-grid-snake.svg" />
+  <img alt="My GitHub contribution snake" src="https://raw.githubusercontent.com/dhanu2004847-ux/dhanu2004847-ux/output/github-contribution-grid-snake.svg" />
+</picture>
+-->
 
-- Build maintainable, secure and practical software.
-- Gain industry experience and deepen system design knowledge.
-- Contribute to open-source projects and keep learning.
+[Explore my contribution history](https://github.com/dhanu2004847-ux)
 
-<p align="center"><b>⚡ BUILD • LEARN • IMPROVE • REPEAT ⚡</b></p>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00f7ff,50:203a43,100:0f2027&amp;height=120&amp;section=footer" alt="Footer banner" />
-</p>
+## Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/dhanushan-ravindran-68011435a/) · [Portfolio](https://heartfelt-beijinho-6dac11.netlify.app/) · [GitHub](https://github.com/dhanu2004847-ux)
+
+<p align="center"><b>Design thoughtfully. Build reliably. Keep learning.</b></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00f7ff,50:203a43,100:0f2027&amp;height=100&amp;section=footer" alt="Footer" /></p>
